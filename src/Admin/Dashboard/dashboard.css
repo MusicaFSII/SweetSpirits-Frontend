@@ -1,0 +1,109 @@
+.titulo {
+  color: var(--chocolat);
+  margin-bottom: 1.5rem;
+}
+
+.titulo h1 {
+  color: var(--chocolat);
+  font-weight: 800;
+}
+
+.metrica_productos,
+.metrica_usuarios {
+  border-radius: 16px;
+  border: 2px solid transparent !important;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.metrica_productos {
+  background: var(--chocolat) !important;
+}
+
+.metrica_usuarios {
+  background: var(--caramel) !important;
+}
+
+.metrica_productos:hover,
+.metrica_usuarios:hover {
+  border-color: var(--vanilla) !important;
+  transform: translateY(-2px);
+}
+
+.metrica_productos .titulo_metrica,
+.metrica_productos .text_metricas {
+  color: var(--crema) !important;
+}
+
+.metrica_usuarios .titulo_metrica,
+.metrica_usuarios .text_metricas {
+  color: var(--crema) !important;
+}
+
+.card_link_wrapper {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+}
+
+.card_link {
+  background-color: var(--rosa) !important;
+  border: 1px solid #F2BFD1 !important;
+  border-left: 6px solid var(--caramel) !important;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 6px 16px rgba(78, 52, 46, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card_link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(78, 52, 46, 0.18);
+}
+
+.card_link .card-body {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0;
+  background-color: transparent;
+  text-align: left;
+}
+
+.card_link .icono_box {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--lavanda);
+  color: var(--chocolat);
+}
+
+.card_link .icono_box svg {
+  margin: 0 !important;
+  color: var(--chocolat);
+}
+
+.card_link .info_contacto {
+  min-width: 0;
+  text-align: left;
+}
+
+.card_link .titulo_card {
+  margin: 0 0 2px;
+  color: var(--chocolat) !important;
+  font-size: 16px;
+  font-weight: 700;
+  background-color: transparent;
+}
+
+.card_link .text_card,
+.card_link .text_value {
+  margin: 0;
+  color: var(--cafe) !important;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  background-color: transparent;
+}

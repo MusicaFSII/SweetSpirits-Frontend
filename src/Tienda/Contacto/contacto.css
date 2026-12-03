@@ -1,0 +1,192 @@
+.contacto .contenedor_logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.contacto .contenedor_logo img {
+  width: 430px;
+  max-width: 90%;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 0;
+}
+
+.contacto div.card.tarjeta_contacto_item {
+  background-color: var(--rosa);
+  border: 1px solid var(--lavanda);
+  border-radius: 12px;
+  padding: 16px;
+  transition: border-color 0.2s ease;
+}
+
+.contacto div.card.tarjeta_contacto_item:hover {
+  border-color: var(--caramel);
+}
+
+.contacto div.card.tarjeta_contacto_item .card-body {
+  background-color: transparent;
+  color: var(--cafe);
+  padding: 0;
+}
+
+.contacto .icono_box {
+  background-color: var(--lavanda);
+  color: var(--chocolat);
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.contacto .titulo_card {
+  color: var(--chocolat);
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.contacto .subtexto_card {
+  color: var(--cafe);
+  font-size: 14px;
+}
+
+.contacto .contenedor_formulario_contacto {
+  width: 100%;
+  padding: 30px;
+  background-color: var(--rosa);
+  border: 1px solid var(--lavanda);
+  border-radius: 16px;
+}
+
+.contacto .contenedor_formulario_contacto h2 {
+  font-size: 30px;
+  text-align: left;
+  margin-bottom: 20px;
+  color: var(--chocolat);
+  font-weight: bold;
+}
+
+.contacto .subtitulo_seccion {
+  color: var(--chocolat);
+  background-color: var(--vanilla);
+  width: fit-content;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.contacto .contenedor_formulario_contacto label {
+  display: block;
+  color: var(--cafe);
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.contacto .contenedor_formulario_contacto .form-control {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--chocolat);
+  background-color: var(--crema);
+  font-size: 15px;
+  border-radius: 8px;
+  color: var(--cafe);
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.contacto .contenedor_formulario_contacto input.form-control:focus,
+.contacto .contenedor_formulario_contacto textarea.form-control:focus {
+  background-color: var(--crema);
+  color: var(--cafe);
+  border-color: var(--chocolat);
+  box-shadow: 0 0 0 3px var(--caramel);
+}
+
+.contacto .contenedor_formulario_contacto .form-control::placeholder {
+  color: #6F625C;
+  opacity: 1;
+}
+
+.contacto .contenedor_formulario_contacto button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  background: var(--caramel);
+  color: var(--texto-boton);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contacto .contenedor_formulario_contacto button:hover {
+  background: var(--chocolat);
+  color: var(--crema);
+}
+
+.contacto .tarjeta_contacto_item.card {
+  background-color: #FCE4EC !important;
+  border: 1px solid #F2BFD1 !important;
+  border-left: 6px solid #E67E22 !important;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 6px 16px rgba(78, 52, 46, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contacto .tarjeta_contacto_item.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(78, 52, 46, 0.18);
+}
+
+.contacto .tarjeta_contacto_item .card-body {
+  padding: 0;
+  background-color: transparent;
+}
+
+.contacto .icono_box {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: #E6D9F2;
+  color: #4E342E;
+  font-size: 22px;
+}
+
+.contacto .info_contacto {
+  min-width: 0;
+  text-align: left;
+}
+
+.contacto .titulo_card {
+  margin: 0 0 2px;
+  color: #4E342E;
+  font-size: 16px;
+}
+
+.contacto .subtexto_card {
+  margin: 0;
+  color: #2C3A47;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}

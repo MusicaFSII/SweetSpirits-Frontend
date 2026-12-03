@@ -1,0 +1,218 @@
+.container {
+  max-width: 1500px;
+}
+
+.catalogo,
+.catalogo .row {
+  background: transparent !important;
+}
+
+.catalogo .cartel {
+  background-color: #E6D9F2;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.catalogo .cartel h2 {
+  margin: 0;
+  color: #4E342E;
+  font-weight: 800;
+}
+
+.catalogo label {
+  color: #4E342E;
+}
+
+.catalogo .form-select {
+  background-color: #FFF9F0;
+  border: 1px solid #4E342E;
+  border-radius: 999px;
+  color: #2C3A47;
+}
+
+.catalogo .form-select:focus {
+  border-color: #4E342E;
+  box-shadow: 0 0 0 3px #E67E22;
+}
+
+.catalogo .card {
+  background: #FCE4EC !important;
+  border: 1px solid #F2BFD1;
+  border-radius: 16px;
+  color: #2C3A47;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.catalogo .card-link:hover .card,
+.catalogo .card-link:focus-visible .card {
+  transform: translateY(-4px);
+  border-color: #E67E22;
+}
+
+.catalogo .img-box {
+  background-color: #FFF9F0;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.catalogo .card-body {
+  background: transparent;
+  color: #2C3A47;
+}
+
+.catalogo .card h6,
+.catalogo .card-title {
+  color: #4E342E;
+}
+
+.catalogo .card h6 {
+  font-weight: 700;
+}
+
+.catalogo .card-text {
+  color: #2C3A47;
+}
+
+.catalogo .stock {
+  display: inline-block;
+  background-color: #FFF394;
+  color: #4E342E;
+  border-radius: 999px;
+  padding: 2px 10px;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.catalogo .precio-antiguo {
+  display: block;
+  color: #6F625C;
+  font-size: 14px;
+  text-decoration: line-through;
+}
+
+.catalogo .precio,
+.catalogo .precio-oferta {
+  color: #4E342E;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.catalogo .precio-oferta {
+  color: #A8540C;
+}
+
+.detalle h1 {
+  color: #4E342E;
+}
+
+.detalle .etiqueta-oferta {
+  background: #FFF394;
+  color: #4E342E;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.container-presentacion {
+  display: flex;
+  gap: 8%;
+  margin: 0 0 8%;
+}
+
+.card-productos-img {
+  height: 500px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.card-precios-detalles {
+  margin-left: 280px;
+  margin-top: 150px;
+}
+
+.precio-total {
+  color: #A8540C;
+  font-size: larger;
+  font-weight: bold;
+}
+
+.button-agregar {
+  height: 50px;
+  width: 300px;
+  font-weight: bold;
+  color: var(--texto-boton, #1F120E) !important;
+  background-color: var(--caramel, #E67E22) !important;
+  border-color: var(--caramel, #E67E22) !important;
+  border-radius: 999px;
+}
+
+.button-agregar:hover {
+  color: var(--crema, #FFF9F0) !important;
+  background-color: var(--chocolat, #4E342E) !important;
+  border-color: var(--chocolat, #4E342E) !important;
+}
+
+.acordeon-descripcion {
+  margin-bottom: 150px;
+}
+
+.acordeon-descripcion .accordion-item {
+  background-color: var(--crema, #FFF9F0);
+  color: var(--cafe, #2C3A47);
+  border-color: var(--lavanda, #E6D9F2);
+}
+
+.acordeon-descripcion .accordion-button {
+  background-color: var(--chocolat, #4E342E);
+  color: var(--crema, #FFF9F0);
+}
+
+.acordeon-descripcion .accordion-button:not(.collapsed) {
+  background-color: var(--lavanda, #E6D9F2);
+  color: var(--chocolat, #4E342E);
+}
+
+.acordeon-descripcion .accordion-button:focus {
+  box-shadow: 0 0 0 3px var(--caramel, #E67E22);
+}
+
+.acordeon-descripcion .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+
+.acordeon-descripcion .accordion-button:not(.collapsed)::after {
+  filter: brightness(0);
+}
+
+.modal-producto .modal-content {
+  background: #FFF9F0;
+  color: #2C3A47;
+  border: 2px solid #E6D9F2;
+  border-radius: 16px;
+}
+
+.modal-producto .modal-title {
+  color: #4E342E;
+}
+
+.modal-producto .btn-seguir,
+.modal-producto .btn-ir {
+  border: 2px solid #4E342E;
+  border-radius: 999px;
+  color: #4E342E;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.modal-producto .btn-ir {
+  background: #E67E22;
+  border-color: #E67E22;
+  color: #1F120E;
+}
+
+.modal-producto .btn-seguir:hover,
+.modal-producto .btn-ir:hover {
+  background: #4E342E;
+  border-color: #4E342E;
+  color: #FFF9F0;
+}

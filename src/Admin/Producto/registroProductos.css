@@ -1,0 +1,134 @@
+dialog#cuadro-ingreso-productos {
+  border: none;
+  border-radius: 16px;
+  padding: 30px;
+  background-color: var(--crema);
+  color: var(--cafe);
+  box-shadow: 0 10px 25px rgba(44, 58, 71, 0.35);
+  margin: auto;
+  width: 420px;
+  max-width: 92vw;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+dialog#cuadro-ingreso-productos::backdrop {
+  background-color: rgba(78, 52, 46, 0.6);
+}
+
+.cuadro-registro {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.cuadro-registro h3 {
+  color: var(--chocolat);
+  font-weight: 800;
+}
+
+.cuadro-registro label {
+  color: var(--cafe);
+  font-weight: 600;
+}
+
+.cuadro-registro input,
+.cuadro-registro select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid var(--lavanda);
+  border-radius: 10px;
+  background-color: #fff;
+  color: var(--cafe);
+  font: inherit;
+}
+
+.cuadro-registro input:focus-visible,
+.cuadro-registro select:focus-visible {
+  outline: 3px solid var(--caramel);
+  outline-offset: 1px;
+  border-color: var(--caramel);
+}
+
+.acciones-formulario {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 50px;
+}
+
+.button-nuevo-producto {
+  background-color: var(--caramel) !important;
+  border-color: var(--caramel) !important;
+  color: var(--texto-boton) !important;
+  border-radius: 999px;
+  font-weight: 700;
+  padding: 0.6rem 1.4rem;
+}
+
+.button-editar-producto {
+  background-color: var(--chocolat) !important;
+  border-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+  border-radius: 999px !important;
+  font-weight: 600 !important;
+}
+
+.button-eliminar-producto {
+  background-color: #F9A8B8 !important;
+  border-color: #F9A8B8 !important;
+  color: var(--chocolat) !important;
+  border-radius: 999px !important;
+  font-weight: 600 !important;
+}
+
+.button-nuevo-producto:hover,
+.button-editar-producto:hover,
+.button-eliminar-producto:hover {
+  filter: brightness(1.08);
+}
+
+.table {
+  --bs-table-bg: transparent;
+  color: var(--cafe);
+}
+
+.table thead th {
+  background-color: var(--chocolat);
+  color: var(--crema);
+  border: none;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: var(--rosa);
+}
+
+.modal-content {
+  background-color: var(--crema);
+  color: var(--cafe);
+  border: 1px solid var(--lavanda);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(44, 58, 71, 0.35);
+}
+
+.modal-header {
+  background-color: var(--rosa);
+  border-bottom: 1px solid var(--lavanda);
+  border-radius: 16px 16px 0 0;
+}
+
+.modal-title {
+  color: var(--chocolat);
+  font-weight: 700;
+}
+
+.modal-footer {
+  border-top: 1px solid var(--lavanda);
+  gap: 8px;
+}
+
+.modal-backdrop.show {
+  --bs-backdrop-bg: #4E342E;
+  --bs-backdrop-opacity: 0.6;
+}

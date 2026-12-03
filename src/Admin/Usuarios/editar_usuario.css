@@ -1,0 +1,140 @@
+.contenedor {
+  width: 100%;
+  max-width: 600px;
+  padding: 40px 20px 20px;
+  margin: auto;
+}
+
+.contenedor_editarUsuario {
+  width: 100%;
+  padding: 40px;
+  margin: auto;
+  background-color: var(--rosa) !important;
+  border: 1px solid var(--lavanda) !important;
+  border-radius: 16px;
+  box-sizing: border-box;
+}
+
+.contenedor_editarUsuario form {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 25px;
+  margin: auto;
+  width: 100%;
+  max-width: 450px;
+  box-sizing: border-box;
+}
+
+.contenedor_editarUsuario form h2 {
+  font-size: 28px;
+  font-weight: 800;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: var(--chocolat);
+}
+
+.contenedor_editarUsuario form label {
+  display: block;
+  color: var(--cafe);
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 14px;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.contenedor_editarUsuario form label:first-of-type {
+  margin-top: 0;
+}
+
+.contenedor_editarUsuario form input,
+.contenedor_editarUsuario form select {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: var(--crema) !important;
+  border: 1px solid var(--chocolat) !important;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  border-radius: 8px;
+  color: var(--cafe);
+  transition: box-shadow 0.2s ease;
+}
+
+.contenedor_editarUsuario form input:focus,
+.contenedor_editarUsuario form select:focus {
+  box-shadow: 0 0 0 3px var(--caramel);
+}
+
+.region-comuna {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.region-comuna select,
+.region-comuna input {
+  padding: 10px 8px;
+  font-size: 14px;
+  flex: 1;
+}
+
+.acciones-botones {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.btn-guardar,
+.btn-cancelar,
+.btn_editar_usuario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1.25rem !important;
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  border: none !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  cursor: pointer;
+  outline: none;
+  transition: filter 0.2s ease;
+}
+
+.btn-guardar,
+.btn-cancelar {
+  flex: 1;
+}
+
+.btn-guardar {
+  background: var(--caramel) !important;
+  color: var(--texto-boton) !important;
+}
+
+.btn-cancelar {
+  background: #F9A8B8 !important;
+  color: var(--chocolat) !important;
+}
+
+.btn_editar_usuario {
+  background-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+}
+
+.btn-guardar:hover,
+.btn-cancelar:hover,
+.btn_editar_usuario:hover {
+  filter: brightness(1.08);
+}
+
+.btn-guardar:focus-visible,
+.btn-cancelar:focus-visible,
+.btn_editar_usuario:focus-visible {
+  outline: 3px solid var(--chocolat) !important;
+  outline-offset: 2px;
+}

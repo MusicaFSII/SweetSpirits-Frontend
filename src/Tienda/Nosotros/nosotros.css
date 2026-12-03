@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap');
+
+.nosotros {
+  min-height: calc(100vh - 80px);
+  padding-top: 24px;
+}
+
+.nosotros-intro {
+  width: calc(100% - 44px);
+  max-width: 1600px;
+  min-height: 560px;
+  margin: 0 auto;
+  padding: 30px 6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 228, 236, 0.78) 0%,
+      rgba(255, 228, 236, 0.48) 45%,
+      rgba(255, 228, 236, 0.08) 100%
+    ),
+    url('/images/intro-pastel.jpg') center / cover no-repeat;
+  border: 1px solid var(--chocolat);
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.nosotros-intro-top,
+.nosotros-intro-bottom,
+.nosotros-intro-content {
+  text-shadow: 0 1px 10px rgba(255, 245, 248, 0.9);
+}
+
+.nosotros-intro-top,
+.nosotros-intro-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--chocolat);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nosotros-intro-content {
+  padding: 70px 0;
+}
+
+.nosotros-eyebrow {
+  display: block;
+  color: var(--chocolat);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.nosotros-intro h1 {
+  margin: 22px 0 25px;
+  font-family: 'Fredoka', sans-serif;
+  color: var(--chocolat);
+  font-size: clamp(42px, 7vw, 104px);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -1px;
+}
+
+.nosotros-intro h1 em {
+  color: var(--caramel);
+  font-style: normal;
+}
+
+.nosotros-intro-content > p {
+  max-width: 480px;
+  color: var(--cafe);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.nosotros-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding-bottom: 8px;
+  color: var(--chocolat);
+  border-bottom: 1px solid var(--caramel);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nosotros-intro-bottom {
+  padding-top: 20px;
+  border-top: 1px solid rgba(78, 52, 46, 0.25);
+}
+
+.nosotros-video-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 100px 5%;
+}
+
+.nosotros-section-heading {
+  margin-bottom: 35px;
+}
+
+.nosotros-section-heading h2,
+.nosotros-story-heading h2 {
+  margin: 15px 0;
+  color: var(--chocolat);
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(42px, 5vw, 76px);
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.nosotros-section-heading h2 span,
+.nosotros-story-heading h2 span {
+  color: var(--caramel);
+}
+
+.nosotros-video-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: var(--lavanda);
+  border: 1px solid var(--chocolat);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.nosotros-video-wrapper iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.nosotros-video-caption {
+  margin-top: 17px;
+  color: var(--chocolat);
+  text-align: right;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nosotros-story {
+  padding: 95px 5% 110px;
+  background: var(--lavanda);
+  border-top: 1px solid var(--chocolat);
+}
+
+.nosotros-story-heading {
+  max-width: 1200px;
+  margin: 0 auto 50px;
+}
+
+.nosotros-story-heading p {
+  color: var(--cafe);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.nosotros-story-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.nosotros-story-card {
+  min-height: 340px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--crema);
+  border: 1px solid var(--chocolat);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.nosotros-story-card.reverse .nosotros-story-text {
+  order: 2;
+}
+
+.nosotros-story-card.reverse .nosotros-story-image {
+  order: 1;
+}
+
+.nosotros-story-text {
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.nosotros-story-number {
+  color: var(--chocolat);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nosotros-story-text h3 {
+  max-width: 420px;
+  margin: 22px 0;
+  color: var(--chocolat);
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(29px, 3vw, 45px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.nosotros-story-text p {
+  max-width: 480px;
+  color: var(--cafe);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.nosotros-story-decoration {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 35px;
+  color: var(--chocolat);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nosotros-story-image {
+  position: relative;
+  min-height: 340px;
+  overflow: hidden;
+  background: var(--rosa);
+}
+
+.nosotros-story-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nosotros-image-number {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  padding: 10px 14px;
+  background: var(--vanilla);
+  color: var(--chocolat);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nosotros-final {
+  padding: 100px 7%;
+  text-align: center;
+  background: var(--chocolat);
+  color: var(--crema);
+}
+
+.nosotros-final-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nosotros-final h2 {
+  margin: 30px 0;
+  color: var(--crema);
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(42px, 5.5vw, 88px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.nosotros-final h2 span {
+  color: var(--vanilla);
+}
+
+.nosotros-final > p {
+  margin-bottom: 30px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.nosotros-final-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 26px;
+  background: var(--caramel);
+  color: var(--texto-boton);
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nosotros-final-button:hover {
+  background: var(--vanilla);
+  color: var(--texto-boton);
+}

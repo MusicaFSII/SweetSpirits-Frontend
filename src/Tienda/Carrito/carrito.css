@@ -1,0 +1,49 @@
+.cuadro-carrito-vacio {
+    color: var(--chocolat) !important;
+    height: 300px;
+}
+
+.resumen-texto {
+    color: var(--chocolat);
+    font-weight: 600;
+}
+
+.boton-carrito-vacio {
+    background-color: var(--caramel) !important;
+    color: var(--crema) !important;
+    font-weight: 700 !important;
+}
+
+.boton-rosa {
+    background-color: #F9A8B8 !important;
+    color: var(--texto-boton) !important;
+    font-weight: 600 !important;
+}
+
+.boton-pago {
+    background-color: var(--caramel) !important;
+    color: var(--crema) !important;
+    font-weight: 700 !important;
+}
+
+.boton-seguir {
+    background-color: var(--lavanda) !important;
+    color: var(--chocolat) !important;
+    font-weight: 600 !important;
+}
+
+.boton-carrito-vacio,
+.boton-rosa,
+.boton-pago,
+.boton-seguir {
+    border: none !important;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.boton-carrito-vacio:hover,
+.boton-rosa:hover,
+.boton-pago:hover,
+.boton-seguir:hover {
+    filter: brightness(0.95);
+    transform: translateY(-2px);
+}

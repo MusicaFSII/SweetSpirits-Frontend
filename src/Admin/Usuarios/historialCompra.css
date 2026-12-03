@@ -1,0 +1,53 @@
+.titulo {
+  color: var(--chocolat);
+  font-weight: 800;
+}
+
+.table.table-bordered {
+  --bs-table-bg: transparent;
+  border: 1px solid var(--lavanda) !important;
+}
+
+thead.tabla_historial th {
+  background-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+  border-color: var(--chocolat) !important;
+}
+
+.table th,
+.table td {
+  background-color: transparent;
+  color: var(--cafe);
+  border-color: var(--lavanda) !important;
+  vertical-align: middle;
+}
+
+.table tbody tr:nth-child(even) td {
+  background-color: var(--rosa);
+}
+
+.boton_volver {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1.25rem !important;
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+  line-height: 1.5;
+  background: var(--caramel) !important;
+  color: var(--texto-boton) !important;
+  border: none !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.boton_volver:hover {
+  background-color: var(--cafe) !important;
+  color: var(--vanilla) !important;
+}
+
+.boton_volver:focus-visible {
+  outline: 3px solid var(--chocolat) !important;
+  outline-offset: 2px;
+}

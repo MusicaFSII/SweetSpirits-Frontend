@@ -1,0 +1,156 @@
+.navbar {
+  width: 100%;
+  height: 85px;
+  padding: 0 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background-color: var(--vanilla);
+  border-bottom: 3px solid var(--crema);
+  box-sizing: border-box;
+  position: relative;
+  z-index: 10;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  min-width: 0;
+  margin-left: 30px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.navbar-logo img {
+  display: block;
+  height: 90px;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  transform: translateY(-6px);
+  transition: transform 0.2s ease;
+}
+
+.navbar-logo:hover img {
+  transform: translateY(-7px) scale(1.04);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.navbar-links a {
+  color: var(--chocolat);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: var(--caramel);
+}
+
+.navbar-links a.active {
+  border-bottom: 2px solid var(--caramel);
+  padding-bottom: 4px;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-left: auto;
+  margin-right: 30px;
+}
+
+.user-logged-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-profile-link,
+.login-action-button,
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--caramel);
+  border-radius: 7px;
+  background-color: transparent;
+  color: var(--chocolat);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.login-action-button {
+  padding: 8px 14px;
+}
+
+.logout-button {
+  gap: 6px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.user-profile-link:hover,
+.login-action-button:hover,
+.logout-button:hover {
+  background-color: var(--caramel);
+  color: var(--vanilla);
+}
+
+.cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 16px;
+  border-radius: 7px;
+  background-color: var(--caramel);
+  color: var(--crema);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  position: relative;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cart-button:hover {
+  background-color: var(--chocolat);
+  color: var(--vanilla);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background-color: var(--vanilla);
+  color: var(--chocolat);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}

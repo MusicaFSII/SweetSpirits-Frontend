@@ -1,0 +1,101 @@
+.contenedor_formulario form {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    margin: auto;
+    width: 100%;
+    max-width: 900px;
+}
+
+.contenedor_formulario h3 {
+    color: var(--chocolat);
+}
+
+.contenedor_formulario form label {
+    color: var(--chocolat);
+    font-weight: 600;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+.contenedor_formulario form input,
+.contenedor_formulario form textarea,
+.contenedor_formulario form select {
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid var(--lavanda);
+    border-radius: 8px;
+    color: var(--cafe);
+    outline: none;
+}
+
+.contenedor_formulario form input:focus,
+.contenedor_formulario form textarea:focus,
+.contenedor_formulario form select:focus {
+    border-color: var(--caramel);
+}
+
+.region-comuna {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.wireframe-box hr {
+    border-top-color: var(--lavanda) !important;
+    opacity: 1;
+}
+
+.boton,
+.boton_volver {
+    border: none !important;
+    font-weight: 700 !important;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.boton {
+    padding: 10px 40px;
+    background-color: var(--caramel) !important;
+    color: var(--crema) !important;
+}
+
+.boton_volver {
+    background-color: var(--lavanda) !important;
+    color: var(--chocolat) !important;
+}
+
+.boton:hover,
+.boton_volver:hover {
+    filter: brightness(0.95);
+    transform: translateY(-2px);
+}
+
+.tarjeta_producto {
+    background-color: var(--rosa) !important;
+    border: 1px solid var(--lavanda) !important;
+    border-radius: 12px;
+}
+
+.text_card {
+    color: var(--chocolat);
+    font-weight: 600;
+}
+
+.tarjeta_producto .accordion-button {
+    background-color: var(--lavanda) !important;
+    color: var(--chocolat) !important;
+    box-shadow: none !important;
+}
+
+.tarjeta_producto .accordion-body {
+    background-color: #fff;
+}
+
+.tarjeta_producto .table th,
+.tarjeta_producto .table td {
+    color: var(--crema);
+    border-color: var(--lavanda);
+    vertical-align: middle;
+    text-align: center;
+}

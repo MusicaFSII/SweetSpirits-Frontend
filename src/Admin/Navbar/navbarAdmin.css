@@ -1,0 +1,126 @@
+.admin-layout,
+.admin-main,
+.admin-content {
+  background-color: var(--crema, #FFF9F0) !important;
+  color: var(--cafe, #2C3A47);
+}
+
+.admin-topbar .brand-title {
+  color: var(--crema) !important;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.admin-sidebar {
+  background-color: var(--vanilla) !important;
+  border-right: 1px solid rgba(255, 249, 240, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  height: 85px;
+  background-color: var(--vanilla) !important;
+  border-color: rgba(255, 249, 240, 0.15) !important;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  text-decoration: none;
+}
+
+.sidebar-logo img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.sidebar-logo:hover img {
+  transform: scale(1.04);
+}
+
+.sidebar-nav {
+  gap: 6px;
+}
+
+.sidebar-nav .nav-link {
+  color: var(--chocolat) !important;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: color 0.2s ease, opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.sidebar-nav .nav-link:hover {
+  color: var(--caramel) !important;
+  opacity: 1;
+  background-color: rgba(255, 249, 240, 0.08);
+}
+
+.sidebar-nav .nav-link.active {
+  color: var(--caramel) !important;
+  background-color: rgba(255, 243, 148, 0.14) !important;
+  font-weight: 700;
+  opacity: 1 !important;
+  border-left: 3px solid var(--caramel);
+}
+
+.sidebar-divider {
+  border: 0;
+  border-top: 1px solid rgba(255, 249, 240, 0.15);
+  margin: 15px 0;
+  opacity: 1;
+}
+
+.btn-store {
+  background-color: var(--caramel) !important;
+  border: none !important;
+  color: var(--crema) !important;
+  font-weight: 700 !important;
+  font-size: 18px !important;
+  padding: 10px  !important;
+  border-radius: 999px !important;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-store:hover {
+  background-color: var(--chocolat) !important;
+  color: var(--vanilla) !important;
+}
+
+.btn-logout {
+  background-color: transparent !important;
+  border: 1px solid var(--caramel) !important;
+  color: var(--chocolat) !important;
+  font-weight: 700 !important;
+  font-size: 18px !important;
+  padding: 10px !important;
+  border-radius: 999px !important;
+  transition: all 0.2s ease !important;
+}
+
+.btn-logout:hover {
+  background-color: var(--caramel) !important;
+  border-color: var(--crema) !important;
+  color: var(--crema) !important;
+}
+
+.admin-topbar {
+  height: 85px;
+  background-color: var(--vanilla) !important;
+  border-bottom: 1px solid rgba(255, 249, 240, 0.15);
+  box-sizing: border-box;
+}
+
+.brand_title {
+  color: var(--chocolat) !important;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}

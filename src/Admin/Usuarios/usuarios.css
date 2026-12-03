@@ -1,0 +1,92 @@
+.titulo {
+  color: var(--chocolat);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.table.table-bordered {
+  --bs-table-bg: transparent;
+  border: 1px solid var(--lavanda) !important;
+}
+
+.tabla_usuarios th {
+  background-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+  border-color: var(--chocolat) !important;
+}
+
+.table th,
+.table td {
+  background-color: transparent;
+  color: var(--cafe);
+  border-color: var(--lavanda) !important;
+  vertical-align: middle;
+}
+
+.table tbody tr:nth-child(even) td {
+  background-color: var(--rosa);
+}
+
+.btn_historial,
+.btn_editar,
+.btn_eliminar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem !important;
+  font-size: 0.8rem !important;
+  font-weight: 700 !important;
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  transition: filter 0.2s ease;
+}
+
+.btn_historial {
+  background-color: var(--vanilla) !important;
+  color: var(--chocolat) !important;
+}
+
+.btn_editar {
+  background-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+}
+
+.btn_eliminar {
+  background-color: #F9A8B8 !important;
+  color: var(--chocolat) !important;
+}
+
+.btn_registrar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.8rem !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  background-color: var(--caramel) !important;
+  color: var(--texto-boton) !important;
+  border: none !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn_registrar:hover {
+  background-color: var(--cafe) !important;
+  color: var(--vanilla) !important;
+}
+
+.btn_historial:hover,
+.btn_editar:hover,
+.btn_eliminar:hover {
+  filter: brightness(1.08);
+}
+
+.btn_historial:focus-visible,
+.btn_editar:focus-visible,
+.btn_eliminar:focus-visible,
+.btn_registrar:focus-visible {
+  outline: 3px solid var(--chocolat) !important;
+  outline-offset: 2px;
+}

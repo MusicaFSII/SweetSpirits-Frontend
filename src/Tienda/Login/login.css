@@ -1,0 +1,204 @@
+.contenedor {
+    width: 100vw;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.contenedor h1 {
+    color: var(--chocolat);
+}
+
+.contenedor_logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.contenedor_logo img {
+    width: 250px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.contenedor_login,
+.contenedor_registro,
+.tarjeta_cuenta {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    margin: 0 auto;
+    background-color: var(--rosa);
+    border: 1px solid var(--lavanda);
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.contenedor_login form,
+.contenedor_registro form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor_login form h2,
+.contenedor_registro form h2,
+.tarjeta_cuenta h2 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--chocolat);
+}
+
+.contenedor_login form label,
+.contenedor_registro form label {
+    color: var(--cafe);
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+.contenedor_login form label:first-of-type,
+.contenedor_registro form label:first-of-type {
+    margin-top: 0;
+}
+
+.contenedor_login form input,
+.contenedor_registro form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--chocolat);
+    border-radius: 6px;
+    background: var(--crema);
+    color: var(--cafe);
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.contenedor_login form input:focus,
+.contenedor_registro form input:focus,
+.region-comuna select:focus {
+    box-shadow: 0 0 0 3px var(--caramel);
+}
+
+.region-comuna {
+    display: flex;
+    gap: 10px;
+}
+
+.region-comuna select,
+.region-comuna input {
+    flex: 1;
+    margin-top: 15px;
+}
+
+.region-comuna select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--chocolat);
+    border-radius: 6px;
+    background: var(--crema);
+    color: var(--cafe);
+    font-size: 16px;
+    outline: none;
+}
+
+.contenedor_login form button,
+.contenedor_registro form button,
+.caja-registro button,
+.caja-login button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    background: var(--caramel);
+    color: var(--texto-boton);
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contenedor_login form button:hover,
+.contenedor_registro form button:hover,
+.caja-registro button:hover,
+.caja-login button:hover {
+    background: var(--chocolat);
+    color: var(--crema);
+}
+
+.caja-registro,
+.caja-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.error {
+    color: #B3261E;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.perfil_banner {
+    background-color: var(--lavanda);
+    border: 1px solid var(--chocolat);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.perfil_info span {
+    display: block;
+    font-size: 13px;
+    color: var(--cafe);
+}
+
+.perfil_info h3 {
+    margin: 4px 0 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--chocolat);
+    word-break: break-word;
+}
+
+.btn_admin,
+.btn_logout {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn_admin {
+    margin-bottom: 12px;
+    border: 1px solid var(--chocolat);
+    background: var(--vanilla);
+    color: var(--chocolat);
+    transition: opacity 0.2s ease;
+}
+
+.btn_admin:hover {
+    opacity: 0.85;
+}
+
+.btn_logout {
+    border: none;
+    background: var(--chocolat);
+    color: var(--crema);
+    transition: background-color 0.2s ease;
+}
+
+.btn_logout:hover {
+    background: var(--cafe);
+}

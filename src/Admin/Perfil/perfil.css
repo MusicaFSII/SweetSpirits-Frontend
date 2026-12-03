@@ -1,0 +1,52 @@
+.icono_color {
+  color: var(--caramel);
+}
+
+.titulo {
+  color: var(--chocolat);
+  font-weight: 800;
+}
+
+.tarjeta_perfil {
+  background-color: var(--rosa) !important;
+  border: 1px solid #F2BFD1 !important;
+  border-left: 6px solid var(--caramel) !important;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(78, 52, 46, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta_perfil:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(78, 52, 46, 0.18);
+}
+
+.text_card {
+  color: var(--cafe);
+}
+
+.btn_editar_perfil {
+  background-color: var(--chocolat) !important;
+  border-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.btn_cambiar_perfil{
+  background-color: #F9A8B8 !important;
+  border-color: #F9A8B8 !important;
+  color: var(--chocolat) !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.btn_editar_perfil:hover,
+.btn_cambiar_perfil:hover {
+  filter: brightness(1.08);
+}

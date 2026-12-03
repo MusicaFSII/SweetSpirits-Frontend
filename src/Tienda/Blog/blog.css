@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+:root {
+    --color-texto: #E67E22;
+    --color-fondo-tarjeta: #FCE4EC;
+}
+
+.titulo-pagina,
+.titulo-blog,
+.titulo-blog-detalle {
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.blog-contenedor .cartel {
+    background-color: var(--lavanda, #E6D9F2);
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.blog-contenedor .titulo-pagina {
+    margin: 0 !important;
+    color: var(--chocolat, #4E342E);
+    font-weight: 800;
+    font-size: 2rem;
+}
+
+.button-crear-blog {
+    display: flex;
+    justify-content: flex-end;
+    max-width: 1000px;
+    margin: 16px auto 20px;
+    padding: 0 20px;
+}
+
+.link-blog {
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.estructura-blogs-inicio {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 20px;
+    background-color: var(--color-fondo-tarjeta) !important;
+    color: var(--color-texto);
+    border: none !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.estructura-blogs-inicio:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+.tamano-imagen-blog {
+    width: 380px !important;
+    max-width: 45%;
+    height: 250px !important;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 0 !important;
+}
+
+.titulo-blog {
+    margin: 0 !important;
+    font-size: 2rem !important;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-texto) !important;
+    word-break: break-word;
+}
+
+.separacion-botones-admin {
+    display: flex;
+    gap: 10px;
+    max-width: 1000px;
+    margin: 10px auto 0;
+    padding: 0 20px;
+}
+
+.separacion-titulo-parrafo {
+    max-width: 900px;
+    margin: 30px auto;
+    overflow: hidden;
+    background-color: var(--color-fondo-tarjeta) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.tamano-imagen-blog-detalle {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 0 !important;
+}
+
+.contenido-texto-blog {
+    padding: 28px 32px 36px;
+}
+
+.titulo-blog-detalle {
+    margin: 0 0 20px !important;
+    font-size: 2.2rem !important;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--color-texto);
+    word-break: break-word;
+}
+
+.parrafo-posicion-tamano {
+    font-size: 1.1rem;
+    line-height: 1.75;
+    color: var(--chocolat, #4E342E);
+    white-space: pre-wrap;      
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+.creacion-blog {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 24px;
+    background-color: var(--color-fondo-tarjeta);
+    color: var(--chocolat, #4E342E);
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.creacion-blog label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.btn_editar_blog,
+.btn_eliminar_blog,
+.btn_registrar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none !important;
+    border-radius: 12px !important;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+.btn_editar_blog,
+.btn_eliminar_blog {
+    padding: 0.85rem 1rem !important;
+    font-size: 0.95rem !important;
+    font-weight: 650 !important;
+    box-shadow: none !important;
+}
+
+.btn_editar_blog {
+    background-color: var(--chocolat, #4E342E) !important;
+    color: var(--crema, #FFF9F0) !important;
+}
+
+.btn_eliminar_blog {
+    background-color: #F9A8B8 !important;
+    color: var(--chocolat, #4E342E) !important;
+}
+
+.btn_editar_blog:hover,
+.btn_eliminar_blog:hover {
+    filter: brightness(1.08);
+}
+
+.btn_registrar {
+    gap: 8px;
+    padding: 0.65rem 1.5rem !important;
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+    background-color: var(--caramel, #E67E22) !important;
+    color: var(--texto-boton, #1F120E) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+    transition: transform 0.2s ease, background-color 0.2s ease,
+                color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn_registrar:hover {
+    transform: translateY(-2px);
+    background-color: var(--chocolat, #4E342E) !important;
+    color: var(--crema, #FFF9F0) !important;
+    box-shadow: 0 4px 12px rgba(78, 52, 46, 0.25) !important;
+}
+
+.btn_registrar:focus-visible,
+.btn_editar_blog:focus-visible,
+.btn_eliminar_blog:focus-visible {
+    outline: 3px solid var(--chocolat, #4E342E) !important;
+    outline-offset: 2px;
+}

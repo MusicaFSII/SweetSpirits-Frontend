@@ -1,0 +1,27 @@
+.footer_contenedor {
+  background-color: var(--vanilla);
+  color: var(--chocolat);
+  padding: 20px;
+  border-top: 3px solid var(--crema);
+}
+
+.footer_letras {
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.footer_logo {
+  object-fit: contain;
+  width: 180px;
+  height: 100px;
+}
+
+.footer_link {
+  color: var(--chocolat);
+  transition: color 0.3s ease;
+}
+
+.footer_link:hover,
+.footer_link:focus {
+  color: var(--caramel);
+}

@@ -1,0 +1,76 @@
+.wireframe-box.tabla_historial {
+  background-color: var(--rosa);
+  border: 1px solid var(--lavanda);
+  border-radius: 16px;
+}
+
+.titulo {
+  color: var(--chocolat);
+  font-weight: 800;
+}
+
+.card.tabla_historial {
+  background-color: var(--crema);
+  border: 1px solid var(--lavanda);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.card.tabla_historial .card-header {
+  background-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+  border-bottom: none;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.card.tabla_historial .card-header .form-select {
+  border: 2px solid var(--lavanda);
+  border-radius: 10px;
+  background-color: var(--crema);
+  color: var(--cafe);
+}
+
+.card.tabla_historial .card-header .form-select:focus {
+  border-color: var(--caramel);
+  box-shadow: 0 0 0 3px rgba(230, 126, 34, 0.35);
+}
+
+.table.tabla_historial {
+  --bs-table-bg: transparent;
+  color: var(--cafe);
+  border-color: var(--lavanda);
+}
+
+.table.tabla_historial thead th {
+  background-color: var(--lavanda);
+  color: var(--chocolat);
+  font-weight: 700;
+}
+
+.table.tabla_historial tbody tr:nth-child(even) {
+  background-color: var(--rosa);
+}
+
+.table.tabla_historial td,
+.table.tabla_historial th {
+  border-color: var(--lavanda);
+}
+
+.botonPDF {
+  background-color: #F9A8B8 !important;
+  border: none !important;
+  color: var(--cafe) !important;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: filter 0.2s ease;
+}
+
+.botonPDF:hover {
+  filter: brightness(1.08);
+}
+
+.botonPDF:focus-visible {
+  outline: 3px solid var(--chocolat);
+  outline-offset: 2px;
+}

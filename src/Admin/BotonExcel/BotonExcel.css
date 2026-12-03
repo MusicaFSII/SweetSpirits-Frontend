@@ -1,0 +1,25 @@
+.botonExcel {
+  background: #ADEBB3 !important;
+  color: var(--chocolat) !important;
+  border: none !important;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: none;
+  transition: filter 0.2s ease;
+}
+
+.botonExcel:hover:not(:disabled) {
+  background: var(--caramel) !important;
+  color: var(--crema) !important;
+  filter: brightness(1.15);
+}
+
+.botonExcel:focus-visible {
+  outline: 3px solid var(--caramel);
+  outline-offset: 2px;
+}
+
+.botonExcel:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

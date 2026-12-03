@@ -1,0 +1,57 @@
+.button-editar-categoria,
+.button-eliminar-categoria {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.85rem !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.button-editar-categoria {
+  background-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+}
+
+.button-eliminar-categoria {
+  background-color: #F9A8B8 !important;
+  color: var(--chocolat) !important;
+}
+
+.button-nuevo-categoria {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.8rem !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  background-color: var(--caramel) !important;
+  color: var(--texto-boton) !important;
+  border: none !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.button-nuevo-categoria:hover{
+  background-color: var(--cafe) !important;
+  color: var(--vanilla) !important;
+}
+
+.button-editar-categoria:hover,
+.button-eliminar-categoria:hover {
+  filter: brightness(1.08);
+}
+
+.button-nuevo-categoria:focus-visible,
+.button-editar-categoria:focus-visible,
+.button-eliminar-categoria:focus-visible {
+  outline: 3px solid var(--chocolat) !important;
+  outline-offset: 2px;
+}

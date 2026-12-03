@@ -1,0 +1,83 @@
+.titulo {
+  color: var(--chocolat);
+  font-weight: 800;
+}
+
+.wireframe-box.tabla_historial {
+  background-color: var(--rosa);
+  border: 1px solid var(--lavanda);
+  border-radius: 16px;
+}
+
+.card.tabla_historial {
+  background-color: var(--crema);
+  border: 1px solid var(--lavanda);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.card.tabla_historial .card-header {
+  background-color: var(--chocolat) !important;
+  color: var(--crema) !important;
+  border-bottom: none;
+}
+
+.card.tabla_historial.card_critico {
+  border: 2px solid var(--caramel);
+}
+
+.card.tabla_historial.card_critico .card-header {
+  background-color: var(--caramel) !important;
+  color: var(--texto-boton) !important;
+}
+
+.table.tabla_historial {
+  --bs-table-bg: transparent;
+  color: var(--cafe);
+  border-color: var(--lavanda);
+}
+
+.table.tabla_historial thead th {
+  background-color: var(--lavanda);
+  color: var(--chocolat);
+  font-weight: 700;
+}
+
+.table.tabla_historial tbody tr:nth-child(even) {
+  background-color: var(--rosa);
+}
+
+.table th,
+.table td {
+  background-color: transparent;
+  color: var(--cafe);
+  border-color: var(--lavanda) !important;
+  vertical-align: middle;
+}
+
+.total_productos,
+.en_stock,
+.sin_stock {
+  border-radius: 16px;
+  border: 2px solid transparent !important;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.total_productos:hover,
+.en_stock:hover,
+.sin_stock:hover {
+  border-color: var(--vanilla) !important;
+  transform: translateY(-2px);
+}
+
+.total_productos { background: var(--cafe) !important; }
+.total_productos .titulo_metrica,
+.total_productos .text_metricas { color: var(--crema) !important; }
+
+.en_stock { background: var(--lavanda) !important; }
+.en_stock .titulo_metrica,
+.en_stock .text_metricas { color: var(--chocolat) !important; }
+
+.sin_stock { background: var(--caramel) !important; }
+.sin_stock .titulo_metrica,
+.sin_stock .text_metricas { color: var(--texto-boton) !important; }
