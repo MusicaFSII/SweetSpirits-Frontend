@@ -1,5 +1,5 @@
 import { BsChevronLeft, BsXCircle } from "react-icons/bs";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
 import './boleta.css';
@@ -7,8 +7,9 @@ import './boleta.css';
 function CompraFallo() {
   const location = useLocation();
   const navigate = useNavigate();
-  const compraId = location.state?.compraId;
-  const errorMsg = location.state?.errorMsg;
+  const [searchParams] = useSearchParams();
+  const compraId = searchParams.get('compraId') || location.state?.compraId;
+  const errorMsg = searchParams.get('error') || location.state?.errorMsg;
 
   return (
     <main className="container-fluid my-4 pagina_boleta">

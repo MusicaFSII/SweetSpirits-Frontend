@@ -1,16 +1,19 @@
 import { BsChevronLeft, BsCheckCircle } from "react-icons/bs";
-import { Link, useLocation, Navigate } from "react-router-dom";
+import { Link, useSearchParams, Navigate } from "react-router-dom";
 import Button from 'react-bootstrap/Button';
 import Table from 'react-bootstrap/Table';
 import Card from 'react-bootstrap/Card';
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useContext } from "react";
+import { CarritoContext } from "../Carrito/Carrito";
 import html2pdf from 'html2pdf.js';
 import './boleta.css';
 
 function CompraExito() {
-  const location = useLocation();
-  const compraId = location.state?.compraId;
+  const [searchParams] = useSearchParams();
+  const compraId = searchParams.get('compraId');
+  const { limpiarCarrito } = useContext(CarritoContext);
   const [compra, setCompra] = useState(null);
+  const [noPagada, setNoPagada] = useState(false);
   const boleta = useRef(null);
 
   useEffect(() => {
@@ -18,10 +21,25 @@ function CompraExito() {
 
     const cargarCompra = async () => {
       try {
-        const response = await fetch(`/api/v1/compras/${compraId}`);
+        let token = '';
+        try {
+          const u = JSON.parse(localStorage.getItem('usuario'));
+          token = u?.token || localStorage.getItem('token') || '';
+        } catch (err) {
+          console.error("Error al leer el token", err);
+        }
+
+        const response = await fetch(`/api/v1/compras/${compraId}`, {
+          headers: { 'Authorization': `Bearer ${token}` }
+        });
         const data = await response.json();
         if (response.ok) {
-          setCompra(data);
+          if (data.estado === 'PAGADA') {
+            setCompra(data);
+            limpiarCarrito(); 
+          } else {
+            setNoPagada(true);
+          }
         }
       } catch (error) {
         console.error("Error al obtener los detalles de la compra:", error);
@@ -44,9 +62,12 @@ function CompraExito() {
     html2pdf().set(opciones).from(elemento).save();
   };
 
-  //si se entra sin haber comprado, no hay boleta que mostrar
   if (!compraId) {
     return <Navigate to="/home" replace />;
+  }
+
+  if (noPagada) {
+    return <Navigate to={`/compraFallo?compraId=${compraId}`} replace />;
   }
 
   return (

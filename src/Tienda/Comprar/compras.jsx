@@ -8,9 +8,23 @@ import './compras.css';
 import { useState, useEffect, useContext} from "react";
 import {CarritoContext} from "../Carrito/Carrito";
 
+//Webpay exige que el navegador llegue a su URL con un POST que lleve el token_ws
+function redirigirAWebpay(url, token) {
+  const form = document.createElement('form');
+  form.method = 'POST';
+  form.action = url;
+  const input = document.createElement('input');
+  input.type = 'hidden';
+  input.name = 'token_ws';
+  input.value = token;
+  form.appendChild(input);
+  document.body.appendChild(form);
+  form.submit();
+}
+
 function Compras() {
   const navigate = useNavigate();
-  const {carrito, costoTotal, totalProductos, limpiarCarrito} = useContext(CarritoContext);
+  const {carrito, costoTotal, totalProductos} = useContext(CarritoContext);
   const [enviando, setEnviando] = useState(false);
   const [logueado, setLogueado] = useState(false);
   const [formData, setFormData] = useState({
@@ -75,7 +89,7 @@ function Compras() {
     }
 
     try {
-      const response = await fetch('/api/v1/compras', {
+      const response = await fetch('/api/v1/compras/webpay/iniciar', {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',
@@ -93,12 +107,11 @@ function Compras() {
       });
 
       const data = await response.json();
-      if (response.ok ) {
-        limpiarCarrito();
-        navigate('/compraExito',{ state: { compraId: data.id } });
-      } else {
-        navigate('/compraFallo',{ state: { errorMsg: data.error} });
+      if (response.ok) {
+        redirigirAWebpay(data.url, data.token);
+        return;
       }
+      navigate('/compraFallo', { state: { errorMsg: data.error || data.message } });
     } catch (error) {
       console.error("Error al enviar la compra:", error);
       navigate('/compraFallo', { state: { errorMsg: "Error al procesar el pago" } });
