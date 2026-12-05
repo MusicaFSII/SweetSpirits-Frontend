@@ -94,7 +94,7 @@
 
 .tarjeta_producto .table th,
 .tarjeta_producto .table td {
-    color: var(--crema);
+    color: var(--caramel);
     border-color: var(--lavanda);
     vertical-align: middle;
     text-align: center;
