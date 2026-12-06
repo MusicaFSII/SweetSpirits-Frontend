@@ -37,6 +37,7 @@ import Dashboard from './Admin/Dashboard/dashboard';
 import Reporte from './Admin/Reportes/reportes';
 import Ordenes from './Admin/Ordenes/ordenes';
 import Comentarios from './Admin/Comentarios/comentarios';
+import BlogsAdmin from './Admin/Blog/blogsAdmin';
 
 function App() {
   return (
@@ -54,7 +55,6 @@ function App() {
               <Route path="/carrito" element={<DetallesCarrito/>} />
               <Route path="/nosotros" element={<Nosotros />} />
               <Route path="/blogs" element={<Blog />} />
-              <Route path="/admin/blogs" element={<Blog />} />
               <Route path="/blogs/:codigo_blog" element={<DetallesBlog />} />
               <Route path="/contacto" element={<Contacto />} />
               <Route path="/compras" element={<Compras />} />
@@ -78,6 +78,8 @@ function App() {
               
               {/* lo que ve solo el admin */}
               <Route element={<ProtectedRoute allowedRoles={['admin']} />}>
+                <Route path="/admin/blogs" element={<BlogsAdmin />} />
+                <Route path="/admin/blogs/:codigo_blog" element={<DetallesBlog />} />
                 <Route path="/historialCompra/:id" element={<HistorialCompra />} />
                 <Route path="/dashboard" element={<Dashboard />} />
                 <Route path="/usuarios" element={<Usuarios />} />
